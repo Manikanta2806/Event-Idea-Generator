@@ -13,7 +13,7 @@ function Home() {
     if (query.trim() === "") return;
     try {
       // ✅ Send POST request to backend
-      const response = await axios.post("https://e540f5fcba3a.ngrok-free.app/generate", {
+      const response = await axios.post("https://14cf4b5544d2.ngrok-free.app/generate", {
         prompt: query,
       });
       console.log(query);
